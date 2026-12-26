@@ -1,0 +1,5 @@
+rule,severity,timestamp,source_ip,username,event_count,unique_users,first_event,last_event,trigger_event_id
+off_hours_success,low,2026-01-12T02:30:00Z,203.0.113.42,rowan.kim,1,1,2026-01-12T02:30:00Z,2026-01-12T02:30:00Z,AUTH-01013
+repeated_failures,medium,2026-01-12T10:04:00Z,198.51.100.20,avery.brooks,5,1,2026-01-12T10:00:00Z,2026-01-12T10:04:00Z,AUTH-01005
+success_after_failures,high,2026-01-12T10:05:00Z,198.51.100.20,avery.brooks,6,1,2026-01-12T10:00:00Z,2026-01-12T10:05:00Z,AUTH-01006
+password_spray_pattern,high,2026-01-12T11:04:00Z,198.51.100.30,,5,5,2026-01-12T11:00:00Z,2026-01-12T11:04:00Z,AUTH-01011

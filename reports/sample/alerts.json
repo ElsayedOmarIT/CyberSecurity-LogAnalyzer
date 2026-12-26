@@ -1,0 +1,50 @@
+[
+  {
+    "rule": "off_hours_success",
+    "severity": "low",
+    "timestamp": "2026-01-12T02:30:00Z",
+    "source_ip": "203.0.113.42",
+    "username": "rowan.kim",
+    "event_count": 1,
+    "unique_users": 1,
+    "first_event": "2026-01-12T02:30:00Z",
+    "last_event": "2026-01-12T02:30:00Z",
+    "trigger_event_id": "AUTH-01013"
+  },
+  {
+    "rule": "repeated_failures",
+    "severity": "medium",
+    "timestamp": "2026-01-12T10:04:00Z",
+    "source_ip": "198.51.100.20",
+    "username": "avery.brooks",
+    "event_count": 5,
+    "unique_users": 1,
+    "first_event": "2026-01-12T10:00:00Z",
+    "last_event": "2026-01-12T10:04:00Z",
+    "trigger_event_id": "AUTH-01005"
+  },
+  {
+    "rule": "success_after_failures",
+    "severity": "high",
+    "timestamp": "2026-01-12T10:05:00Z",
+    "source_ip": "198.51.100.20",
+    "username": "avery.brooks",
+    "event_count": 6,
+    "unique_users": 1,
+    "first_event": "2026-01-12T10:00:00Z",
+    "last_event": "2026-01-12T10:05:00Z",
+    "trigger_event_id": "AUTH-01006"
+  },
+  {
+    "rule": "password_spray_pattern",
+    "severity": "high",
+    "timestamp": "2026-01-12T11:04:00Z",
+    "source_ip": "198.51.100.30",
+    "username": null,
+    "event_count": 5,
+    "unique_users": 5,
+    "first_event": "2026-01-12T11:00:00Z",
+    "last_event": "2026-01-12T11:04:00Z",
+    "trigger_event_id": "AUTH-01011"
+  }
+]

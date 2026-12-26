@@ -1,0 +1,20 @@
+name: Log analyzer validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/generate_logs.py
+      - run: python -m log_analyzer data/authentication.csv --config config/rules.json --output reports/sample --strict
+      - run: git diff --exit-code -- data/authentication.csv reports/sample
+      - run: bash scripts/analyze_batch.sh data/authentication.csv reports/local

@@ -1,0 +1,10 @@
+{
+  "failure_threshold": 5,
+  "failure_window_minutes": 10,
+  "spray_user_threshold": 5,
+  "spray_window_minutes": 10,
+  "recovery_failure_threshold": 5,
+  "recovery_window_minutes": 15,
+  "business_start_hour": 6,
+  "business_end_hour": 22
+}

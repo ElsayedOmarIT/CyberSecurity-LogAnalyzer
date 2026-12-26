@@ -1,0 +1,31 @@
+{
+  "processed_events": 1013,
+  "invalid_rows": 0,
+  "successful_logins": 943,
+  "failed_logins": 70,
+  "alert_count": 4,
+  "flagged_sources": 3,
+  "severity_counts": {
+    "high": 2,
+    "medium": 1,
+    "low": 1
+  },
+  "rule_counts": {
+    "off_hours_success": 1,
+    "password_spray_pattern": 1,
+    "repeated_failures": 1,
+    "success_after_failures": 1
+  },
+  "first_timestamp": "2026-01-01T08:00:00Z",
+  "last_timestamp": "2026-01-12T11:05:00Z",
+  "thresholds": {
+    "failure_threshold": 5,
+    "failure_window_minutes": 10,
+    "spray_user_threshold": 5,
+    "spray_window_minutes": 10,
+    "recovery_failure_threshold": 5,
+    "recovery_window_minutes": 15,
+    "business_start_hour": 6,
+    "business_end_hour": 22
+  }
+}

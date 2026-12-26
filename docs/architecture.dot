@@ -1,0 +1,20 @@
+digraph architecture {
+  graph [rankdir=TB, bgcolor=white, pad=0.3, nodesep=0.4, ranksep=0.5, fontname="Helvetica", fontsize=19, label="Authentication log analysis", labelloc=t];
+  node [shape=box, style="rounded,filled", fillcolor="#edf4f9", color="#57728b", fontname="Helvetica", fontsize=12, margin="0.18,0.12"];
+  edge [color="#63768b", arrowsize=0.7, fontname="Helvetica", fontsize=10];
+  input [label="Authentication CSV"];
+  parse [label="Validate records\nNormalize timestamps and IPs"];
+  invalid [label="Row validation report", fillcolor="#faede4"];
+  rules [label="Rule configuration"];
+  detect [label="Sliding-window detection\nFailures · Spray · Recovery · Off-hours", fillcolor="#dbeaf5"];
+  report [label="Alert correlation\nand severity summary"];
+  csv [label="CSV + JSON"];
+  markdown [label="Security report"];
+  input -> parse;
+  parse -> invalid [label="rejected"];
+  parse -> detect [label="valid events"];
+  rules -> detect;
+  detect -> report;
+  report -> csv;
+  report -> markdown;
+}
